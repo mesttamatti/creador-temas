@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Creador de temas</title>
+  <link rel="stylesheet" href="styles.css" />
+
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+  <header class="hero columna">
+    <h1>Creador de temas</h1>
+    <span class="user">
+      <div id="link"></div>
+      <a href="https://www.linkedin.com/in/mesttamatti/"> @mesttamatti</a>
+    </span>
+  </header>
+
+  <!-- INFO -->
+  <section class="card alineacion columna info">
+    <h3>¿Cómo funciona?</h3>
+    <p>
+      Se deja al azar la selección de un conjunto de palabras,
+      color principal y secundarios.
+    </p>
+  </section>
+
+  <!-- COLOR WHEEL -->
+  <section class="card alineacion columna" id="paleta" >
+    <h3 style="margin-block-start: 0em; margin-block-end: 0em;">Color Wheel</h3>
+    <div class="colorwheel">
+      <div id="c1" style="background-color:#F03224" title="#F03224"></div>
+      <div id="c2" style="background-color:#A71E48" title="#A71E48"></div>
+      <div id="c3" style="background-color:#7C3696" title="#7C3696"></div>
+      <div id="c4" style="background-color:#463291" title="#463291"></div>
+      <div id="c5" style="background-color:#3E5EAB" title="#3E5EAB"></div>
+      <div id="c6" style="background-color:#1495CF" title="#1495CF"></div>
+      <div id="c7" style="background-color:#62B146" title="#62B146"></div>
+      <div id="c8" style="background-color:#D0DD36" title="#D0DD36"></div>
+      <div id="c9" style="background-color:#F2EB3A" title="#F2EB3A"></div>
+      <div id="c10" style="background-color:#F8BD17" title="#F8BD17"></div>
+      <div id="c11" style="background-color:#F99B1F" title="#F99B1F"></div>
+      <div id="c12" style="background-color:#F05424" title="#F05424"></div>
+    </div>
+  </section>
+
+  <!-- KEYWORDS -->
+  <section class="card alineacion columna" >
+    <div class="keywords-header">
+      <span><input id="cantidad"> </input> Keywords</span>
+      <button class="limpiar">Limpiar</button>
+      </div>
+      <div class="alineacion fila">
+<div class="key-select alineacion columna" style="margin: 0px 20px;">
+        <p id="keys-1">Naturaleza y Elementos</p>
+        <p id="keys-3">Musica y Sonido</p>
+        <p id="keys-5">Fantasía y Misterio</p>
+        <p id="keys-7">Historia y Cultura</p>
+      </div>
+    <div class="key-select alineacion columna" style="margin: 0px 20px;">
+        <p id="keys-2">Emociones y Estados</p>
+        <p id="keys-4">Formas y Objetos</p>
+        <p id="keys-6">Clima y Tiempo</p>
+        <p id="keys-8">Animales y Criaturas</p>
+      </div>
+      </div>
+      
+  
+  </section>
+
+  <!-- ACTION -->
+   <section class ="card alineacion fila"style="background-color: white;">
+  <button class="generate">▶</button>
+   </section>
+
+
+  <!-- RESULT -->
+  <section class="card result alineacion fila" id="resultado" >
+    
+    
+  </section>
+
+  <script src="results.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
